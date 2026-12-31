@@ -1,0 +1,34 @@
+# PHP
+vendor/
+composer.phar
+*.php~
+
+# Ambientes locais
+.env
+.env.*
+!.env.example
+config.local.php
+local.php
+
+# Logs e caches
+*.log
+cache/
+tmp/
+*.cache
+
+# Ambientes de desenvolvimento
+.idea/
+.vscode/
+*.code-workspace
+.phpunit.result.cache
+
+# Sistemas operacionais
+.DS_Store
+Desktop.ini
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+*~
